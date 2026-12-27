@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "examples": [
+    {
+      "id": "sample1",
+      "fur": 1,
+      "pattern": 1,
+      "coat": 1,
+      "hat": 1
+    },
+    {
+      "id": "sample2",
+      "fur": 2,
+      "pattern": 2,
+      "coat": 2,
+      "hat": 2
+    },
+    {
+      "id": "sample3",
+      "fur": 3,
+      "pattern": 3,
+      "coat": 0,
+      "hat": 3
+    }
+  ],
+  "cats": []
+}

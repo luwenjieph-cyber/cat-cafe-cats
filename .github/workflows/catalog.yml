@@ -1,0 +1,27 @@
+name: Cat Cafe catalogue
+on:
+  issues:
+    types: [opened, edited, closed, reopened, deleted, transferred]
+  push:
+    branches: [main]
+    paths: [catalog.py, test_catalog.py, .github/workflows/catalog.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: read
+concurrency:
+  group: rebuild-catalogue
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 -m unittest -v
+      - run: python3 catalog.py
+        env:
+          GH_TOKEN: ${{ github.token }}
