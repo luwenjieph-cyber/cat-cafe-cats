@@ -1,0 +1,60 @@
+name: Monthly pet contest
+on:
+  issues:
+    types: [opened, edited, reopened, closed, deleted, transferred]
+  schedule:
+    - cron: '17 0 * * *'
+      timezone: Pacific/Auckland
+  push:
+    branches: [main]
+    paths: ['season.py', 'test_season.py', '.github/workflows/season.yml', '.github/ISSUE_TEMPLATE/original-pet.yml']
+  workflow_dispatch:
+    inputs:
+      decision:
+        type: choice
+        description: Refresh standings or review the next candidate on BOARD.md
+        required: true
+        options:
+          - refresh
+          - approve
+          - reject
+      issue:
+        description: Issue number only, required for approve or reject
+        required: false
+        type: string
+permissions:
+  contents: write
+  issues: read
+concurrency:
+  group: monthly-cafe-competition
+  cancel-in-progress: false
+  queue: max
+jobs:
+  contest:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Prepare contest image validator
+        run: python3 -m pip install --quiet --only-binary=:all: Pillow
+      - name: Run isolated ranking and image tests
+        run: python3 -B -m unittest -v
+      - name: Update competition
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DECISION: ${{ inputs.decision }}
+          ISSUE_NUMBER: ${{ inputs.issue }}
+        run: python3 -B season.py
+      - name: Save only contest data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- BOARD.md standings.json pool.json pets
+          git diff --cached --quiet && exit 0
+          git commit -m "Update monthly design board and approved pet pool"
+          git pull --rebase origin main
+          git push origin HEAD:main

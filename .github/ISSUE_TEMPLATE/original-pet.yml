@@ -1,0 +1,29 @@
+name: "Original pet · 原创宠物 · Mascota original"
+description: "Monthly Top 3 · 每月前三名 · Concurso mensual"
+title: "[PET] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Title / 标题 / Título** — `[PET] Coco`
+        Use 1–14 letters, digits, spaces or hyphens after the prefix. Keep the artwork and title unchanged through voting.
+        在标题前缀后填 1～14 个汉字、拉丁字母、数字、空格或短横线。投票期间请勿更换作品。
+        Escribe el nombre tras el prefijo (1–14 caracteres). No cambies el dibujo durante la votación.
+
+        Your GitHub account and entry will be public. No personal photos or private information.
+        投稿和 GitHub 账号公开，请勿上传个人照片或隐私信息。
+        Tu cuenta de GitHub y la obra serán públicas. No publiques fotos personales ni datos privados.
+  - type: textarea
+    id: drawing
+    attributes:
+      label: "Original PNG · 原创设计图 · Dibujo original"
+      description: "Drag ONE transparent PNG into this box. 64–1024 px, ≤2 MiB. 直接拖入一张透明 PNG。 Arrastra un PNG transparente aquí."
+    validations:
+      required: true
+  - type: checkboxes
+    id: original
+    attributes:
+      label: "Permission · 投稿确认 · Permiso"
+      options:
+        - label: "ORIGINAL-ART — I created this design and allow Cat Café to display, resize and distribute it in the public catalog and game, including visits and in-game coin unlocks. 我拥有该原创设计并允许猫咖在公开目录及游戏内展示、缩放和分发，用于串门及游戏金币解锁。 Soy autor de la obra y autorizo su uso, ajuste de tamaño y distribución en el catálogo público y el juego para visitas y desbloqueos con monedas del juego."
+          required: true

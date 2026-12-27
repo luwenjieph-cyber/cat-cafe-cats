@@ -21,7 +21,7 @@ jobs:
         with:
           ref: main
           persist-credentials: false
-      - run: python3 -m unittest -v
+      - run: python3 -m unittest -v test_catalog
       - run: python3 catalog.py
         env:
           GH_TOKEN: ${{ github.token }}
