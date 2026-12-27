@@ -4,7 +4,7 @@
 
 把小黑猫放在桌面上，工作时看它戴着安全帽砌砖。攒下的金币可以换新伙伴和装饰。
 
-**[下载 CatCafe.exe · 313 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe)**　[ZIP + 中英西说明 · 约 176 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe-Windows.zip)　[版本说明与校验值](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest)
+**[下载 CatCafe.exe · 约 334 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe)**　[ZIP + 中英西说明 · 约 185 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe-Windows.zip)　[版本说明与校验值](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest)
 
 > **灵感与致谢 · Inspiration & thanks · Inspiración y agradecimientos**
 >
@@ -16,7 +16,7 @@
 
 <img src="assets/companions.png" width="390" alt="猫咖九只伙伴。黑猫初始拥有，其他八只用游戏金币解锁。Nine pets, starting with one black cat.">
 
-1. 下载一个 EXE，拖到桌面，双击启动。免安装，无需登录。选择 ZIP 的话先解压，双击里面的 `猫咖.exe`。
+1. 下载一个 EXE，拖到桌面，双击启动。免安装，无需登录。首次打开请选择语言，阅读并同意[用户协议](AGREEMENT.md)后进入。选择 ZIP 的话先解压，双击里面的 `猫咖.exe`。
 2. 右键宠物打开面板。默认英语，点右上角设置，选 **Language → 简体中文**。左键摸摸它，长按可拎起来，拖到角落只留小爪子。
 3. **开机自启动** 默认关闭。开启前先放好 EXE，移动或删除前关闭开关。**专注提醒** 默认每 2 小时，可在设置中输入 1～1440 分钟，或按加减按钮调整。提醒间隔不改变金币或每轮时长。
 4. 初始拥有一只迷你黑猫。键鼠活动可自动开始专注，空闲两分钟暂停。完成一轮每分钟得 1 枚金币，挂机每 5 分钟得 1 枚。跟打动画默认关闭。
@@ -25,11 +25,13 @@
 
 <img src="assets/lake.png" width="360" alt="月光湖钓鱼 · Moonlight Lake · Lago de la Luna">
 
-适用于 Windows 10 / 11，需 .NET Framework 4.8 或更新的 4.x 版本。程序尚未做代码签名。存档保存在当前电脑的 `%LOCALAPPDATA%\Wenjie\CatCafe`，复制 EXE 不会带走进度。更新前从面板退出旧版，再替换程序。
+适用于 Windows 10 / 11，需 .NET Framework 4.8 或更新的 4.x 版本。程序尚未做代码签名。存档保存在当前电脑的 `%LOCALAPPDATA%\Wenjie\CatCafe`，复制 EXE 不会带走进度。**2.20.0 及更早版本**需要先退出旧程序，再手动打开新版一次。
 
-**English** · [Download for Windows](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe) and double-click to play. No installation or account required. Right-click your black cat to get started. Earn coins to unlock eight friends offline. Download published monthly winners from **Pet shop → Community → Sync picks**. Go to **Home → Go fishing** and tap when you see the yellow exclamation mark. Each fish can feed your pet once. Saves stay on your PC. Settings includes optional startup at Windows sign-in and an adjustable focus reminder (default 2 hours).
+**更新由你决定。** 从 2.21.0 开始，默认只在每次启动时向 GitHub 查询一次正式版本。可以在协议页或「设置 → 每次启动检查更新」关闭。运行中不轮询，重新启用后下次启动才检查。有新版时点「查看并更新」，再次勾选协议并确认后才下载、校验、覆盖原文件并重启。选「保留旧版」即可继续使用。
 
-**Español** · [Descarga para Windows](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe) y haz doble clic. Sin instalación ni cuenta. Haz clic derecho en el gatito negro y elige Español en los ajustes. Desbloquea ocho mascotas con monedas sin conexión. Descarga los ganadores publicados desde **Tienda → Comunidad → Actualizar**. En **Inicio → Ir a pescar**, pulsa cuando veas la exclamación amarilla. Cada pez sirve para una comida. La partida se guarda en tu PC. En Ajustes puedes activar el inicio con Windows y personalizar el aviso de enfoque (cada 2 horas por defecto).
+**English** · [Download for Windows](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe) and double-click to play. No installation or account required. Read and accept the [user agreement](AGREEMENT.md) before playing. Update checks run once at startup and can be disabled in Settings. Download and replacement require your approval. Right-click your black cat to get started. Earn coins to unlock eight friends offline. Download published monthly winners from **Pet shop → Community → Sync picks**. Go to **Home → Go fishing** and tap when you see the yellow exclamation mark. Each fish can feed your pet once. Saves stay on your PC. Settings includes optional startup at Windows sign-in and an adjustable focus reminder (default 2 hours).
+
+**Español** · [Descarga para Windows](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe) y haz doble clic. Sin instalación ni cuenta. Lee y acepta el [acuerdo de usuario](AGREEMENT.md) antes de jugar. Solo se buscan actualizaciones al iniciar. Puedes desactivarlo en Ajustes. La descarga y la sustitución requieren tu aprobación. Haz clic derecho en el gatito negro y elige Español en los ajustes. Desbloquea ocho mascotas con monedas sin conexión. Descarga los ganadores publicados desde **Tienda → Comunidad → Actualizar**. En **Inicio → Ir a pescar**, pulsa cuando veas la exclamación amarilla. Cada pez sirve para una comida. La partida se guarda en tu PC. En Ajustes puedes activar el inicio con Windows y personalizar el aviso de enfoque (cada 2 horas por defecto).
 
 ## Monthly original pets · 原创宠物月赛 · Concurso mensual
 
