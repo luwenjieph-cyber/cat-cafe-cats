@@ -6,6 +6,14 @@
 
 **[下载 CatCafe.exe · 313 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe)**　[ZIP + 中英西说明 · 约 176 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe-Windows.zip)　[版本说明与校验值](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest)
 
+> **灵感与致谢 · Inspiration & thanks · Inspiración y agradecimientos**
+>
+> 猫咖的开发灵感来自 [KuroCat](https://github.com/qianyiai/KuroCat)，尤其是小黑猫跟着键盘节奏拍爪子、坐上小船钓鱼的互动。感谢原作者 [Kevin Hao（@qianyiai）](https://github.com/qianyiai) 和所有 [KuroCat 贡献者](https://github.com/qianyiai/KuroCat/graphs/contributors)，谢谢你们把这只可爱的小黑猫开源分享给大家。
+>
+> Cat Café was inspired by KuroCat, especially the little black cat tapping along as you type and fishing from a boat. Thank you to its creator, Kevin Hao, and everyone who contributed to KuroCat for sharing it as an open-source project.
+>
+> KuroCat inspiró a Café Gatuno, en especial el gatito negro que mueve las patitas al ritmo del teclado y sale a pescar en barca. Gracias a su creador, Kevin Hao, y a quienes contribuyeron a KuroCat por compartirlo como proyecto de código abierto.
+
 <img src="assets/companions.png" width="390" alt="猫咖九只伙伴。黑猫初始拥有，其他八只用游戏金币解锁。Nine pets, starting with one black cat.">
 
 1. 下载一个 EXE，拖到桌面，双击启动。免安装，无需登录。选择 ZIP 的话先解压，双击里面的 `猫咖.exe`。
