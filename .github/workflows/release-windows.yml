@@ -1,0 +1,75 @@
+name: Publish Cat Cafe 2.20.0 portable
+on:
+  push:
+    branches: [codex/windows-2.20.0]
+permissions:
+  contents: read
+concurrency:
+  group: publish-cat-cafe-2-20-0
+  cancel-in-progress: false
+jobs:
+  clean-start:
+    runs-on: windows-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Start the verified EXE alone in a clean folder
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $dir = Join-Path $env:RUNNER_TEMP 'Cat Cafe portable'
+          [void][IO.Directory]::CreateDirectory($dir)
+          $file = Join-Path $dir 'CatCafe.exe'
+          $zip = [IO.Compression.ZipFile]::OpenRead((Resolve-Path 'windows/CatCafe-Windows.zip').Path)
+          try {
+            if ($zip.Entries.Count -ne 4) {throw 'Unexpected file count'}
+            [IO.Compression.ZipFileExtensions]::ExtractToFile($zip.GetEntry('猫咖.exe'),$file)
+          } finally { $zip.Dispose() }
+          if ((Get-FileHash -LiteralPath $file).Hash -ne 'ffae08c9a621f74caa39f34c1f2de9d79cb415750dc9deddbcf1d47573f7b69b') {throw 'Wrong player binary'}
+          if ((Get-ChildItem -LiteralPath $dir -Force).Count -ne 1) {throw 'Unexpected dependency'}
+          $pet = Start-Process -FilePath $file -WorkingDirectory $dir -PassThru -WindowStyle Hidden
+          if (!$pet.WaitForInputIdle(20000)) {throw 'UI did not initialize'}
+          Start-Sleep -Seconds 3
+          $pet.Refresh()
+          if ($pet.HasExited -or !$pet.Responding) {throw 'App did not stay responsive'}
+          $second = Start-Process -FilePath $file -WorkingDirectory $dir -PassThru -WindowStyle Hidden
+          if (!$second.WaitForExit(12000) -or $second.ExitCode -ne 0) { throw 'Second launch did not signal the first instance' }
+          Start-Sleep -Seconds 1
+          $pet.Refresh()
+          if ($pet.HasExited -or !$pet.Responding) {throw 'App not responding after second launch'}
+          if ((Get-ChildItem -LiteralPath $dir -Force).Count -ne 1) {throw 'Unexpected files beside the EXE'}
+          $shortcut = Join-Path ([Environment]::GetFolderPath('Startup')) 'Wenjie.CatCafe.lnk'
+          if (Test-Path -LiteralPath $shortcut) {throw 'Startup should be off on first launch'}
+          Write-Output 'Single-file launch, second-launch and startup opt-in checks passed'
+  publish:
+    if: github.repository == 'luwenjieph-cyber/cat-cafe-cats' && github.ref == 'refs/heads/codex/windows-2.20.0'
+    needs: clean-start
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the archive, preview and player executable
+        working-directory: windows
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          with ZipFile("CatCafe-Windows.zip") as bundle:
+              assert sorted(bundle.namelist()) == sorted(["猫咖.exe","猫咖使用说明.txt","Guide-English.txt","Guía-Español.txt"])
+              Path("CatCafe.exe").write_bytes(bundle.read("猫咖.exe"))
+          PY
+          sha256sum -c SHA256SUMS.txt
+      - name: Release portable Windows build
+        working-directory: windows
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v2.20.0 CatCafe.exe CatCafe-Windows.zip pets.png SHA256SUMS.txt \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest \
+            --title "猫咖 · Cat Café · Café Gatuno 2.20.0 | Windows" --notes-file notes.md
