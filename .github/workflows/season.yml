@@ -7,7 +7,7 @@ on:
       timezone: Pacific/Auckland
   push:
     branches: [main]
-    paths: ['season.py', 'test_season.py', '.github/workflows/season.yml', '.github/ISSUE_TEMPLATE/original-pet.yml']
+    paths: ['season.py', 'submissions.py', 'notify.py', 'test_*.py', '.github/workflows/season.yml', '.github/ISSUE_TEMPLATE/original-pet.yml']
   workflow_dispatch:
     inputs:
       decision:
@@ -18,8 +18,14 @@ on:
           - refresh
           - approve
           - reject
+          - publish
+          - notify
       issue:
-        description: Issue number only, required for approve or reject
+        description: Original issue number for all actions except refresh
+        required: false
+        type: string
+      final_png:
+        description: Reviewed transparent PNG on GitHub (required for publish, optional for approve)
         required: false
         type: string
 permissions:
@@ -48,6 +54,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           DECISION: ${{ inputs.decision }}
           ISSUE_NUMBER: ${{ inputs.issue }}
+          FINAL_PNG: ${{ inputs.final_png }}
         run: python3 -B season.py
       - name: Save only contest data
         run: |
@@ -58,3 +65,22 @@ jobs:
           git commit -m "Update monthly design board and approved pet pool"
           git pull --rebase origin main
           git push origin HEAD:main
+  announce:
+    needs: contest
+    if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && (inputs.decision == 'approve' || inputs.decision == 'notify')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Mention the owner once per selected entry
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DECISION: ${{ inputs.decision }}
+          ISSUE_NUMBER: ${{ inputs.issue }}
+        run: python3 -B notify.py

@@ -13,11 +13,16 @@ body:
         Your GitHub account and entry will be public. No personal photos or private information.
         投稿和 GitHub 账号公开，请勿上传个人照片或隐私信息。
         Tu cuenta de GitHub y la obra serán públicas. No publiques fotos personales ni datos privados.
+        Text alone is welcome. Optionally attach ONE static PNG, JPG/JPEG or plain SVG (shapes only). No other files or links.
+        可以只写想法。也可以拖入一张静态 PNG、JPG/JPEG 或纯图形 SVG。其他文件和外链不参评。
+        Basta con una idea. Puedes adjuntar un solo PNG, JPG/JPEG o SVG estático de formas simples. Sin otros archivos ni enlaces.
+        2 MiB max · PNG/JPG 64–1024 px per side · [Rules / 规则 / Reglas](https://github.com/luwenjieph-cyber/cat-cafe-cats/blob/main/README.md)
   - type: textarea
     id: drawing
     attributes:
-      label: "Original PNG · 原创设计图 · Dibujo original"
-      description: "Drag ONE transparent PNG into this box. 64–1024 px, ≤2 MiB. 直接拖入一张透明 PNG。 Arrastra un PNG transparente aquí."
+      label: "Idea or drawing · 想法或设计图 · Idea o dibujo"
+      description: "Describe your pet or drop an image here. 描述宠物外形、性格或动作，或直接拖入图片。 Describe tu mascota o adjunta una imagen."
+      placeholder: "A shy duck hiding under a leaf. / 下雨时会躲进叶子里的小鸭子。 / Un patito tímido que se esconde bajo una hoja."
     validations:
       required: true
   - type: checkboxes
@@ -25,5 +30,5 @@ body:
     attributes:
       label: "Permission · 投稿确认 · Permiso"
       options:
-        - label: "ORIGINAL-ART — I created this design and allow Cat Café to display, resize and distribute it in the public catalog and game, including visits and in-game coin unlocks. 我拥有该原创设计并允许猫咖在公开目录及游戏内展示、缩放和分发，用于串门及游戏金币解锁。 Soy autor de la obra y autorizo su uso, ajuste de tamaño y distribución en el catálogo público y el juego para visitas y desbloqueos con monedas del juego."
+        - label: "ORIGINAL-ART — I created this idea or artwork and allow Cat Café to illustrate, adapt, display and distribute it in the public catalog and game for visits and coin unlocks. 我原创了这份想法或设计，允许猫咖绘制、改编并在公开目录和游戏中展示和分发，用于串门和金币解锁。 Creé esta idea u obra y autorizo a Cat Café a ilustrarla, adaptarla, mostrarla y distribuirla en el catálogo público y el juego para visitas y desbloqueos con monedas."
           required: true

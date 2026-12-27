@@ -2,31 +2,31 @@
 
 ## Monthly original pets · 原创宠物月赛 · Concurso mensual
 
-[Submit original art · 投稿原创图 · Enviar dibujo](https://github.com/luwenjieph-cyber/cat-cafe-cats/issues/new?template=original-pet.yml) · [Vote 👍 · 点赞投票 · Votar](https://github.com/luwenjieph-cyber/cat-cafe-cats/issues?q=is%3Aissue%20is%3Aopen%20in%3Atitle%20%22%5BPET%5D%22) · [Standings · 榜单 · Clasificación](BOARD.md) · [Pet pool · 宠物池 · Colección](pool.json)
+[Submit an idea or drawing · 投稿想法或原画 · Enviar idea o dibujo](https://github.com/luwenjieph-cyber/cat-cafe-cats/issues/new?template=original-pet.yml) · [Vote 👍 · 点赞投票 · Votar](https://github.com/luwenjieph-cyber/cat-cafe-cats/issues?q=is%3Aissue%20is%3Aopen%20in%3Atitle%20%22%5BPET%5D%22) · [Standings · 榜单 · Clasificación](BOARD.md) · [Pet pool · 宠物池 · Colección](pool.json)
 
 ### 中文
 
-1. 每月一期，以奥克兰当地时间为准，首期从 2026 年 12 月开放之日起至 12 月 31 日结束。标题写成 **[PET] 小饼干**。使用上方投稿表单，拖入一张自己创作、透明背景的静态 PNG，长宽各 64～1024 像素，最大 2 MiB。保留勾选确认，不要添加网址、脚本、照片或个人资料。投稿及账号公开。
+1. 每月一期，以奥克兰当地时间为准，首期从 2026 年 12 月开放之日起至 12 月 31 日结束。标题写成 **[PET] 小饼干**。**没图也可以。** 在上方表单描述你的原创宠物，例如「小鸭子下雨时会把叶子顶在头上」。可单独投稿图片，也可图文一起。附件只接受一张静态 PNG、JPG/JPEG 或纯图形 SVG，最大 2 MiB。位图长宽各 64～1024 像素。SVG 限 UTF-8 静态形状与路径，不接受脚本、样式表、外部引用或嵌入图片。其他文件不参评。保留勾选确认，不要添加网址、脚本、照片或个人资料。投稿及账号公开。
 2. 在作品 **Issue 主帖** 点 👍。同一账号对每件作品最多一票，可支持多件；自赞、机器人、评论区表情和其他表情无效。同一作者每月只计第一份仍开放的有效投稿。没有有效票的作品不入选。同票按 Issue 编号从小到大排序。
 3. 榜单每天更新，也会在投稿变更后刷新。次月首次结算按当月创建、仍保留的有效点赞锁定票数。月末请保持投稿开放且不要换图。已锁定作品若被修改或关闭，将从后续名单撤下。首次结算前撤销的赞不计。运行延迟时请以榜单时间与审核状态为准。
-4. 管理员按排名审核原创性、适宜性、授权和图片规格。未通过则顺延，最多三名，宁缺毋滥。通过后原图会被处理为游戏用静态头像，玩家可在社区宠物店用 **30 枚游戏金币** 解锁，也可以在串门时遇到。原投稿链接用于署名和查看原作。
+4. 管理员按排名审核原创性、适宜性、授权和图片规格。未通过则顺延，最多三名，宁缺毋滥。入选后会发布带「【猫咖】」标记的公告，列出作品名、名次、票数和原帖。纯创意、JPG、非透明 PNG 和 SVG 可入选并保留名额，待维护者制作、审核游戏图后上架。请勿修改原帖。上架后玩家可在社区宠物店用 **30 枚游戏金币** 解锁，也可以在串门时遇到。原投稿链接用于署名和查看原作。
 5. 关闭投稿可撤下后续目录中的作品。已下载的本地副本、Git 历史和第三方缓存可能继续存在。下方旧版 DIY 投稿及明信片独立运行，不占比赛名额。
 
 ### English
 
-Each Auckland calendar month, submit one original transparent PNG using the form above. Use **[PET] Cookie** as a title example. Each dimension must be 64–1024 px, at most 2 MiB. Confirm your authorship and permission for distribution. Your issue and account are public. Do not include personal information or extra links.
+Each Auckland calendar month, submit an original idea in words, a drawing, or both. One static PNG, JPG/JPEG or simple SVG (shapes and paths only) is optional. No other files. Use **[PET] Cookie** as a title example. Maximum 2 MiB. Raster images must be 64–1024 px per side. Confirm your authorship and permission for distribution. Your issue and account are public. Do not include personal information or extra links.
 
 React with 👍 to the original issue. Only one vote per account per entry counts. Comments, self-votes and bots are excluded. Only the earliest valid open entry per author counts. Ties favor the lower issue number. The board refreshes daily. The first snapshot after month-end counts reactions created during the month that are still present. Keep the submission open and unchanged. At least one vote is required.
 
-Maintainers review in rank order, skipping rejected designs. Up to three approved designs per month join the visitor pool and the shop for 30 in-game coins each. They are distributed as static artwork with a link to the original entry. Closing the issue withdraws future distribution, but existing copies and history may remain. Regular DIY posts and postcards are separate.
+Maintainers review in rank order, skipping rejected designs. Up to three winners are announced publicly each month. Ideas and previews keep their places until game artwork is ready. Published pets join the visitor pool and the shop for 30 in-game coins each. They are distributed as static artwork with a link to the original entry. Closing the issue withdraws future distribution, but existing copies and history may remain. Regular DIY posts and postcards are separate.
 
 ### Español
 
-Cada mes, según la hora de Auckland, presenta un PNG transparente original en el formulario. Ejemplo de título: **[PET] Galleta**. Cada lado debe medir entre 64 y 1024 píxeles y el archivo debe pesar como máximo 2 MiB. Confirma la autoría y el permiso de distribución. La cuenta y la propuesta serán públicas. No incluyas datos privados ni enlaces adicionales.
+Cada mes, según la hora de Auckland, envía una idea original por escrito, un dibujo o ambos. Puedes adjuntar un solo PNG, JPG/JPEG o SVG estático de formas y trazados simples. No se admiten otros archivos. Ejemplo de título: **[PET] Galleta**. Máximo 2 MiB. Las imágenes PNG y JPG deben medir de 64 a 1024 píxeles por lado. Confirma la autoría y el permiso de distribución. La cuenta y la propuesta serán públicas. No incluyas datos privados ni enlaces adicionales.
 
 Vota con 👍 en la publicación original. Solo cuenta un voto por cuenta y diseño. Se excluyen votos propios, bots y reacciones a comentarios. Se toma la primera propuesta válida y abierta de cada autor. En caso de empate gana el número de publicación menor. El recuento se actualiza a diario. El primer cierre tras el fin del mes fija los votos del mes que sigan presentes. Mantén la publicación abierta y sin cambios. Se requiere al menos un voto.
 
-Se revisan las propuestas por orden de votos. Si se rechaza una, se pasa a la siguiente. Hasta tres diseños aprobados al mes se incorporan a las visitas y a la tienda por 30 monedas del juego cada uno. Se distribuye una imagen estática con enlace a la obra original. Cerrar la publicación retira el diseño del catálogo futuro, aunque pueden quedar copias e historial. Los diseños del editor y las postales siguen por separado.
+Se revisan las propuestas por orden de votos. Si se rechaza una, se pasa a la siguiente. Se anuncian hasta tres ganadores cada mes. Las ideas y los bocetos conservan su puesto hasta tener la ilustración final. Las mascotas publicadas se incorporan a las visitas y a la tienda por 30 monedas del juego cada uno. Se distribuye una imagen estática con enlace a la obra original. Cerrar la publicación retira el diseño del catálogo futuro, aunque pueden quedar copias e historial. Los diseños del editor y las postales siguen por separado.
 
 [Maintainer review · 管理员审核](REVIEW.md)
 

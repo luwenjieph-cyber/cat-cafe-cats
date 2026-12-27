@@ -27,7 +27,7 @@ class Monthly(unittest.TestCase):
         self.items=[make(i) for i in range(1,7)]
         self.doc=dict(current='2026-12',live=[],months={})
     def refresh(self,t=CLOSED):
-        return update(self.doc,self.items,t,count)
+        return update(self.doc,self.items,t,count,lambda url:"PNG")
     def rows(self):
         return self.doc['months']['2026-12']
     def test_auckland(self):
