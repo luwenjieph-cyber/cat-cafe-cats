@@ -40,7 +40,7 @@ jobs:
           ref: main
           fetch-depth: 1
       - name: Prepare contest image validator
-        run: python3 -m pip install --quiet --only-binary=:all: Pillow
+        run: 'python3 -m pip install --quiet --only-binary=:all: Pillow'
       - name: Run isolated ranking and image tests
         run: python3 -B -m unittest -v
       - name: Update competition
