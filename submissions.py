@@ -73,13 +73,18 @@ def check_svg(raw):
     shapes = {"path", "rect", "circle", "ellipse", "line", "polyline", "polygon"}
     attrs = set(("width height viewBox version x y x1 y1 x2 y2 cx cy r rx ry d points "
                  "id transform fill stroke opacity stroke-width stroke-linecap stroke-linejoin "
-                 "fill-rule fill-opacity stroke-opacity stroke-miterlimit shape-rendering").split())
+                 "fill-rule fill-opacity stroke-opacity stroke-miterlimit shape-rendering clip-rule").split())
+    clips = {node.get("id") for node in root.iter(ns + "clipPath")}
     found = False
     for i, node in enumerate(root.iter()):
         tag = node.tag.removeprefix(ns)
-        if i > 5000 or not node.tag.startswith(ns) or tag not in shapes | {"svg", "title", "desc", "g"}:
+        if i > 5000 or not node.tag.startswith(ns) or tag not in shapes | {"svg", "title", "desc", "g", "defs", "clipPath"}:
             raise ValueError("Unsupported SVG element")
         for key, value in node.attrib.items():
+            if key == "clip-path" and (tag == "g" or tag in shapes):
+                local = re.fullmatch(r"url\(#([a-zA-Z0-9_-]+)\)", value)
+                if local and local[1] in clips:
+                    continue
             if key not in attrs or not re.fullmatch(r"[-+ #.,%()a-zA-Z0-9\s]+", value) or "url" in value.lower():
                 raise ValueError("Unsupported SVG attribute")
         if tag in shapes and node.attrib:

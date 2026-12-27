@@ -26,6 +26,14 @@ def image(fmt, animated=False):
 
 
 class Entries(unittest.TestCase):
+    def test_vector_clipping(self):
+        clip = b'<defs><clipPath id="eye"><path d="M0 0L0 12L12 12Z" clip-rule="evenodd"/></clipPath></defs>'
+        clipped = SVG.replace(b'<circle', clip+b'<circle clip-path="url(#eye)"')
+        self.assertEqual(preview(clipped), "SVG")
+        for ref in (b"#missing", b"https://other.test/file.svg#eye"):
+            with self.assertRaises(ValueError):
+                preview(clipped.replace(b"#eye", ref))
+
     def test_form(self):
         for text in ("爱打盹的水獭", "Shy owl", "Un pez feliz"):
             self.assertEqual(submission(form(text)), "")
