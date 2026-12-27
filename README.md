@@ -1,5 +1,24 @@
 # Cat Café · 猫咖 · Café Gatuno
 
+**Windows 桌面宠物 · Portable desktop pet · Mascota de escritorio**
+
+把小黑猫放在桌面上，工作时看它戴着安全帽砌砖。攒下的金币可以换新伙伴和装饰。
+
+**[下载 CatCafe.exe · 281 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe)**　[ZIP + 中英西说明 · 161 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe-Windows.zip)　[版本说明与校验值](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest)
+
+<img src="assets/companions.png" width="390" alt="猫咖九只伙伴。黑猫初始拥有，其他八只用游戏金币解锁。Nine pets, starting with one black cat.">
+
+1. 下载一个 EXE，拖到桌面，双击启动。免安装，无需登录。选择 ZIP 的话先解压，双击里面的 `猫咖.exe`。
+2. 右键宠物打开面板。默认英语，点右上角设置，选 **Language → 简体中文**。左键摸摸它，长按可拎起来，拖到角落只留小爪子。
+3. 初始拥有一只迷你黑猫。键鼠活动可自动开始专注，空闲两分钟暂停。完成一轮每分钟得 1 枚金币，挂机每 5 分钟得 1 枚。跟打动画默认关闭。
+4. 另外八只可在宠物店离线解锁。进入 **宠物店 → 社区 → 同步入选** 联网下载已发布的月赛宠物，解锁后可离线使用。榜单尚无已发布作品时，社区列表为空。
+
+适用于 Windows 10 / 11，需 .NET Framework 4.8 或更新的 4.x 版本。程序尚未做代码签名。存档保存在当前电脑的 `%LOCALAPPDATA%\Wenjie\CatCafe`，复制 EXE 不会带走进度。更新前从面板退出旧版，再替换程序。
+
+**English** · [Download for Windows](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe) and double-click to play. No installation or account required. Right-click your black cat to get started. Earn coins to unlock eight friends offline. Download published monthly winners from **Pet shop → Community → Sync picks**. Saves stay on your PC.
+
+**Español** · [Descarga para Windows](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe) y haz doble clic. Sin instalación ni cuenta. Haz clic derecho en el gatito negro y elige Español en los ajustes. Desbloquea ocho mascotas con monedas sin conexión. Descarga los ganadores publicados desde **Tienda → Comunidad → Actualizar**. La partida se guarda en tu PC.
+
 ## Monthly original pets · 原创宠物月赛 · Concurso mensual
 
 [Submit an idea or drawing · 投稿想法或原画 · Enviar idea o dibujo](https://github.com/luwenjieph-cyber/cat-cafe-cats/issues/new?template=original-pet.yml) · [Vote 👍 · 点赞投票 · Votar](https://github.com/luwenjieph-cyber/cat-cafe-cats/issues?q=is%3Aissue%20is%3Aopen%20in%3Atitle%20%22%5BPET%5D%22) · [Standings · 榜单 · Clasificación](BOARD.md) · [Pet pool · 宠物池 · Colección](pool.json)
@@ -49,4 +68,4 @@ Se revisan las propuestas por orden de votos. Si se rechaza una, se pasa a la si
 
 GitHub Actions 在申请发生变化时自动核对开放的 Issue。未通过格式、部件范围和归属检查的条目不会进入目录。刷新可能需要几分钟。通过与否以目录为准。外部链接、代码、用户文件和自定义昵称不会被分发给客户端。
 
-本仓库提供公开造型、月赛审核、入选美术和自愿回执，不托管桌宠程序或个人存档。
+本仓库提供 Windows 玩家版、公开造型、月赛审核、入选美术和自愿回执。桌宠程序源码与玩家存档均不在公开仓库。
