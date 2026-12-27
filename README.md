@@ -4,7 +4,7 @@
 
 把小黑猫放在桌面上，工作时看它戴着安全帽砌砖。攒下的金币可以换新伙伴和装饰。
 
-**[下载 CatCafe.exe · 约 292 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe)**　[ZIP + 中英西说明 · 约 166 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe-Windows.zip)　[版本说明与校验值](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest)
+**[下载 CatCafe.exe · 313 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe)**　[ZIP + 中英西说明 · 约 176 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe-Windows.zip)　[版本说明与校验值](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest)
 
 <img src="assets/companions.png" width="390" alt="猫咖九只伙伴。黑猫初始拥有，其他八只用游戏金币解锁。Nine pets, starting with one black cat.">
 
@@ -12,13 +12,16 @@
 2. 右键宠物打开面板。默认英语，点右上角设置，选 **Language → 简体中文**。左键摸摸它，长按可拎起来，拖到角落只留小爪子。
 3. **开机自启动** 默认关闭。开启前先放好 EXE，移动或删除前关闭开关。**专注提醒** 默认每 2 小时，可在设置中输入 1～1440 分钟，或按加减按钮调整。提醒间隔不改变金币或每轮时长。
 4. 初始拥有一只迷你黑猫。键鼠活动可自动开始专注，空闲两分钟暂停。完成一轮每分钟得 1 枚金币，挂机每 5 分钟得 1 枚。跟打动画默认关闭。
-5. 另外八只可在宠物店离线解锁。进入 **宠物店 → 社区 → 同步入选** 联网下载已发布的月赛宠物，解锁后可离线使用。榜单尚无已发布作品时，社区列表为空。
+5. **猫窝 → 去钓鱼**。看到浮漂上方的黄色感叹号，2.6 秒内点「收竿」或桌面上的小船。每条鱼可喂宠物一次，库存空了才花金币。图鉴会保留五种鱼的数量与最大尺寸。
+6. 另外八只可在宠物店离线解锁。进入 **宠物店 → 社区 → 同步入选** 联网下载已发布的月赛宠物，解锁后可离线使用。榜单尚无已发布作品时，社区列表为空。
+
+<img src="assets/lake.png" width="360" alt="月光湖钓鱼 · Moonlight Lake · Lago de la Luna">
 
 适用于 Windows 10 / 11，需 .NET Framework 4.8 或更新的 4.x 版本。程序尚未做代码签名。存档保存在当前电脑的 `%LOCALAPPDATA%\Wenjie\CatCafe`，复制 EXE 不会带走进度。更新前从面板退出旧版，再替换程序。
 
-**English** · [Download for Windows](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe) and double-click to play. No installation or account required. Right-click your black cat to get started. Earn coins to unlock eight friends offline. Download published monthly winners from **Pet shop → Community → Sync picks**. Saves stay on your PC. Settings includes optional startup at Windows sign-in and an adjustable focus reminder (default 2 hours).
+**English** · [Download for Windows](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe) and double-click to play. No installation or account required. Right-click your black cat to get started. Earn coins to unlock eight friends offline. Download published monthly winners from **Pet shop → Community → Sync picks**. Go to **Home → Go fishing** and tap when you see the yellow exclamation mark. Each fish can feed your pet once. Saves stay on your PC. Settings includes optional startup at Windows sign-in and an adjustable focus reminder (default 2 hours).
 
-**Español** · [Descarga para Windows](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe) y haz doble clic. Sin instalación ni cuenta. Haz clic derecho en el gatito negro y elige Español en los ajustes. Desbloquea ocho mascotas con monedas sin conexión. Descarga los ganadores publicados desde **Tienda → Comunidad → Actualizar**. La partida se guarda en tu PC. En Ajustes puedes activar el inicio con Windows y personalizar el aviso de enfoque (cada 2 horas por defecto).
+**Español** · [Descarga para Windows](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe) y haz doble clic. Sin instalación ni cuenta. Haz clic derecho en el gatito negro y elige Español en los ajustes. Desbloquea ocho mascotas con monedas sin conexión. Descarga los ganadores publicados desde **Tienda → Comunidad → Actualizar**. En **Inicio → Ir a pescar**, pulsa cuando veas la exclamación amarilla. Cada pez sirve para una comida. La partida se guarda en tu PC. En Ajustes puedes activar el inicio con Windows y personalizar el aviso de enfoque (cada 2 horas por defecto).
 
 ## Monthly original pets · 原创宠物月赛 · Concurso mensual
 
