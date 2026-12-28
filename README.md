@@ -4,7 +4,7 @@
 
 把小黑猫放在桌面上，工作时看它戴着安全帽砌砖。攒下的金币可以换新伙伴和装饰。
 
-**[下载 CatCafe.exe · 350 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe)**　[ZIP + 中英西说明 · 约 193 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe-Windows.zip)　[版本说明与校验值](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest)
+**[下载 CatCafe.exe · 360 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe)**　[ZIP + 中英西说明 · 约 196 KiB](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe-Windows.zip)　[版本说明与校验值](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest)
 
 > **灵感与致谢 · Inspiration & thanks · Inspiración y agradecimientos**
 >
@@ -17,23 +17,24 @@
 <img src="assets/companions.png" width="390" alt="猫咖九只伙伴。黑猫初始拥有，其他八只用游戏金币解锁。Nine pets, starting with one black cat.">
 
 1. 下载一个 EXE，拖到桌面，双击启动。免安装，无需登录。首次打开请选择语言，阅读并同意[用户协议](AGREEMENT.md)后进入。选择 ZIP 的话先解压，双击里面的 `猫咖.exe`。
-2. 右键宠物打开面板。默认英语，点右上角设置，选 **Language → 简体中文**。左键摸摸它，长按可拎起来，拖到角落只留小爪子。
-3. **开机自启动** 默认关闭。开启前先放好 EXE，移动或删除前关闭开关。**专注提醒** 默认每 2 小时，可在设置中输入 1～1440 分钟，或按加减按钮调整。提醒间隔不改变金币或每轮时长。
+2. 右键宠物打开面板。默认英语，点右上角设置，选 **Language → 简体中文**。七组设置默认收起，每次只展开一组。左键摸摸它，长按可拎起来，拖到角落只留小爪子。
+3. **启动与显示 → 开机自启动** 默认关闭。开启前先放好 EXE，移动或删除前关闭开关。**专注提醒** 默认每 2 小时，可在设置中输入 1～1440 分钟，或按加减按钮调整。提醒间隔不改变金币或每轮时长。
 4. 初始拥有一只迷你黑猫。键鼠活动可自动开始专注，空闲两分钟暂停。完成一轮每分钟得 1 枚金币，挂机每 5 分钟得 1 枚。跟打动画默认关闭。
 5. **猫窝 → 去钓鱼**。看到浮漂上方的黄色感叹号，2.6 秒内点「收竿」或桌面上的小船。图鉴显示每种鱼的饱食度、库存和最大尺寸。小金鱼 +15、蓝鳍鱼 +20、桃花鱼 +25、圆河豚 +35、星光锦鲤 +50。
 6. **自动觅食**。每只宠物第一次在家饿到 0 就会学会自己吃鱼。之后饱食度降到 90 左右就会先吃库存里的常见鱼，没鱼自己钓，外出时暂停。只有手动喂食且没鱼时才花 1 金币。
 7. **备忘录**。右键宠物，选「备忘录」直接写，第一行自动成为标题。按 Ctrl+N 新建，Ctrl+S 立即保存。笔记会自动保存在这台电脑上，换宠物也能看。备忘录使用当前 Windows 账号加密，不上传。换电脑或重装系统前请另行复制重要内容。
-8. 另外八只可在宠物店离线解锁。进入 **宠物店 → 社区 → 同步入选** 联网下载已发布的月赛宠物，解锁后可离线使用。榜单尚无已发布作品时，社区列表为空。
+8. **串门 → 出发城市**。默认从 16 座城市随机选择虚拟起点，点骰子可换一个。旧版已指定的城市保留，原本没有城市的会显示随机起点。可以重新选择「不提供」。不读取实际位置，只有每次明确勾选并提交明信片才会分享。
+9. 另外八只可在宠物店离线解锁。进入 **宠物店 → 社区 → 同步入选** 联网下载已发布的月赛宠物，解锁后可离线使用。榜单尚无已发布作品时，社区列表为空。
 
 <img src="assets/lake.png" width="360" alt="月光湖钓鱼 · Moonlight Lake · Lago de la Luna">
 
 适用于 Windows 10 / 11，需 .NET Framework 4.8 或更新的 4.x 版本。程序尚未做代码签名。存档保存在当前电脑的 `%LOCALAPPDATA%\Wenjie\CatCafe`，复制 EXE 不会带走进度。**2.20.0 及更早版本**需要先退出旧程序，再手动打开新版一次。
 
-**更新由你决定。** 从 2.21.0 开始，默认只在每次启动时向 GitHub 查询一次正式版本。可以在协议页或「设置 → 每次启动检查更新」关闭。运行中不轮询，重新启用后下次启动才检查。有新版时点「查看并更新」，再次勾选协议并确认后才下载、校验、覆盖原文件并重启。选「保留旧版」即可继续使用。
+**更新由你决定。** 从 2.21.0 开始，默认只在每次启动时向 GitHub 查询一次正式版本。可以在协议页或「设置 → 版本与更新 → 每次启动检查更新」关闭。运行中不轮询，重新启用后下次启动才检查。有新版时点「查看并更新」，再次勾选协议并确认后才下载、校验、覆盖原文件并重启。选「保留旧版」即可继续使用。
 
-**English** · [Download for Windows](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe) and double-click to play. No installation or account required. Read and accept the [user agreement](AGREEMENT.md) before playing. Update checks run once at startup and can be disabled in Settings. Download and replacement require your approval. Right-click your black cat and choose **Notes** to write. Notes save automatically and are encrypted for your Windows user. Copy important text separately before changing PCs. Earn coins to unlock eight friends offline. Download published monthly winners from **Pet shop → Community → Sync picks**. Go to **Home → Go fishing** and tap when you see the yellow exclamation mark. Fish restore 15 to 50 fullness. At zero fullness your pet learns to eat stored fish or fish for itself to maintain 90+ at home. It never spends coins automatically. Saves stay on your PC. Settings includes optional startup at Windows sign-in and an adjustable focus reminder (default 2 hours).
+**English** · [Download for Windows](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe) and double-click to play. No installation or account required. Read and accept the [user agreement](AGREEMENT.md) before playing. Update checks run once at startup and can be disabled in Settings. Download and replacement require your approval. Right-click your black cat and choose **Notes** to write. Notes save automatically and are encrypted for your Windows user. Copy important text separately before changing PCs. Earn coins to unlock eight friends offline. Download published monthly winners from **Pet shop → Community → Sync picks**. Go to **Home → Go fishing** and tap when you see the yellow exclamation mark. Fish restore 15 to 50 fullness. At zero fullness your pet learns to eat stored fish or fish for itself to maintain 90+ at home. It never spends coins automatically. Saves stay on your PC. Settings opens one section at a time. Under Visits you can reroll the random virtual home city, select a city or opt out.
 
-**Español** · [Descarga para Windows](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe) y haz doble clic. Sin instalación ni cuenta. Lee y acepta el [acuerdo de usuario](AGREEMENT.md) antes de jugar. Solo se buscan actualizaciones al iniciar. Puedes desactivarlo en Ajustes. La descarga y la sustitución requieren tu aprobación. Haz clic derecho en el gatito negro y abre **Notas** para escribir. Las notas se guardan automáticamente y se cifran para tu usuario de Windows. Copia los textos importantes antes de cambiar de PC. Desbloquea ocho mascotas con monedas sin conexión. Descarga los ganadores publicados desde **Tienda → Comunidad → Actualizar**. En **Inicio → Ir a pescar**, pulsa cuando veas la exclamación amarilla. Cada pez aporta de 15 a 50 de saciedad. Al llegar a cero, tu mascota aprende a comer de la reserva o a pescar para mantenerse en 90 o más en casa. Nunca gasta monedas automáticamente. La partida se guarda en tu PC. En Ajustes puedes activar el inicio con Windows y personalizar el aviso de enfoque (cada 2 horas por defecto).
+**Español** · [Descarga para Windows](https://github.com/luwenjieph-cyber/cat-cafe-cats/releases/latest/download/CatCafe.exe) y haz doble clic. Sin instalación ni cuenta. Lee y acepta el [acuerdo de usuario](AGREEMENT.md) antes de jugar. Solo se buscan actualizaciones al iniciar. Puedes desactivarlo en Ajustes. La descarga y la sustitución requieren tu aprobación. Haz clic derecho en el gatito negro y abre **Notas** para escribir. Las notas se guardan automáticamente y se cifran para tu usuario de Windows. Copia los textos importantes antes de cambiar de PC. Desbloquea ocho mascotas con monedas sin conexión. Descarga los ganadores publicados desde **Tienda → Comunidad → Actualizar**. En **Inicio → Ir a pescar**, pulsa cuando veas la exclamación amarilla. Cada pez aporta de 15 a 50 de saciedad. Al llegar a cero, tu mascota aprende a comer de la reserva o a pescar para mantenerse en 90 o más en casa. Nunca gasta monedas automáticamente. La partida se guarda en tu PC. Ajustes abre una sección a la vez. En Visitas puedes cambiar la ciudad virtual al azar, elegir una ciudad o no proporcionar ninguna.
 
 ## Monthly original pets · 原创宠物月赛 · Concurso mensual
 
@@ -78,7 +79,7 @@ Se revisan las propuestas por orden de votos. Si se rechaza una, se pasa a la si
 - 造型格式为 `CAT1:随机编号:毛色:花纹:领巾:头饰`。随机编号为 16 位小写十六进制数，各选项从 0 开始，最大编号依次为 4、3、2、3。
 - 每个 GitHub 账号同时保留一个造型编号。修改原申请可更新造型，也可以使用同编号重新提交，最新有效项优先。请保留最早的一条，以便保留之前的回执。
 - 收到其他玩家的访客后，可以自愿发出 `CARD1:访客编号:城市编号`。同一造型每个非本人账号只计一家。回执由玩家自报，不能验证实际住址或真实距离。
-- 城市 0 代表不提供。1～16 依次对应奥克兰、惠灵顿、基督城、悉尼、墨尔本、东京、新加坡、香港、上海、北京、广州、深圳、伦敦、温哥华、洛杉矶、纽约。任何城市都只表示玩家选择的代表城市。
+- 城市 0 代表不提供。1～16 依次对应奥克兰、惠灵顿、基督城、悉尼、墨尔本、东京、新加坡、香港、上海、北京、广州、深圳、伦敦、温哥华、洛杉矶、纽约。这些编号只代表虚拟城市，不说明玩家的真实位置。
 - 公开 Issue 的账号、正文与历史可能被他人看到。即使撤回，也不能保证清除 Git 历史和第三方副本。不愿公开时直接跳过即可。
 - 关闭自己的所有相关 Issue 可使对应投稿或回执退出后续目录。多次提交时只关闭最新条目会恢复早前仍开放的有效项。
 
