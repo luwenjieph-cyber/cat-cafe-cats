@@ -4,6 +4,6 @@
 
 Pacific/Auckland · 👍 on the original issue · 图或创意均可，入选后备齐游戏图再上架 · Ideas o dibujos.
 
-## 2026-12 · Live / 暂定 / Provisional
+## 2027-01 · Live / 暂定 / Provisional
 
 No valid entries yet. 暂无有效投稿。 Aún no hay propuestas válidas.
